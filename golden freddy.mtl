@@ -1,0 +1,252 @@
+# File produced by Open Asset Import Library (http://www.assimp.sf.net)
+# (assimp v5.3.0)
+
+newmtl wfreddydark
+Kd 1 1 1
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+map_Kd *0
+
+newmtl Endo_1.003
+Kd 0.571124852 0.571124852 0.571124852
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl Endo_2.003
+Kd 0.0481718257 0.0481718257 0.0481718257
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl wfreddylight
+Kd 1 1 1
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+map_Kd *2
+
+newmtl eyebrows
+Kd 0 0 0
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl Endo_1
+Kd 0.571124852 0.571124852 0.571124852
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl grey
+Kd 0.223227963 0.223227963 0.223227963
+Ke 0 0 0
+d 0
+Ns 250
+illum 2
+
+newmtl Endo_2
+Kd 0.048259344 0.048259344 0.048259344
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl material
+Kd 1 0 0
+Ks 1 1 1
+Ke 0 0 0
+d 0
+Ns 250
+illum 2
+
+newmtl wiregrey
+Kd 0.223227963 0.223227963 0.223227963
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl wireblue
+Kd 0 0 1
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl wirered
+Kd 1 0 0
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl Material.001
+Kd 0 0 0
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl teeth
+Kd 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+map_Kd *3
+
+newmtl nose2
+Kd 0 0 0
+Ke 0 0 0
+d 1
+Ns 562.5
+illum 2
+
+newmtl Material
+Kd 1 1 1
+Ks 1 1 1
+Ke 1 1 1
+d 0
+Ns 1000
+illum 2
+
+newmtl wfreddylight.002
+Kd 1 1 1
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+map_Kd *2
+
+newmtl wireyellow
+Kd 1 0.218159527 0
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl Endo_2.004
+Kd 0.0481718257 0.0481718257 0.0481718257
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl Endo_1.004
+Kd 0.571124852 0.571124852 0.571124852
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl grey.004
+Kd 0.223227963 0.223227963 0.223227963
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl red.003
+Kd 1 0 0
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl mic1
+Kd 0.223227963 0.223227963 0.223227963
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl mic2
+Kd 0.014993039 0.014993039 0.014993039
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl michead
+Kd 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+map_Kd *4
+
+newmtl Shadeless
+Kd 0 0 0
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl Endo_1.002
+Kd 0.571124852 0.571124852 0.571124852
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl red.001
+Kd 1 0 0
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+
+newmtl Endo_2.002
+Kd 0.0481718257 0.0481718257 0.0481718257
+Ks 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
+newmtl grey.001
+Kd 0.223227963 0.223227963 0.223227963
+Ke 0 0 0
+d 0
+Ns 250
+illum 2
+
+newmtl blue
+Kd 0 0 1
+Ke 0 0 0
+d 0
+illum 1
+
+newmtl wfreddydark.001
+Kd 1 1 1
+Ks 1 1 1
+Ke 0 0 0
+d 1
+Ns 250
+illum 2
+map_Kd *0
+
+newmtl $Material_32
+Kd 1 1 1
+Ke 0 0 0
+d 1
+illum 1
+
